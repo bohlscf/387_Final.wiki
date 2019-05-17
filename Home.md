@@ -1,1 +1,1 @@
-Welcome to the 387_Final wiki!
+This is the report for the Rep Counter device created by Charley Bohls. The purpose of this device is to count someone's reps during a _certain exercise_ **and then compare to past lifts**. Another capability is that it can be used as a timer for other exercises.
