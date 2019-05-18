@@ -3,3 +3,5 @@
 2. Reading values on the accelerometer also caused problems because sometimes the sensor would lose connection due to loose wires. Even after it regained connection, the accelerometer would not read correct values. 
 3. The keypad I used for the project caused me some problems as well. There were times when the keypad would not pick up a button being pressed. Therefore, you would have to press it multiple times before it would correctly read it.
 4. 
+
+![](https://github.com/bohlscf/387_Final/blob/Pictures/Band%20Pic.JPG)
