@@ -14,3 +14,6 @@ This page documents a few problems that I encountered through the design process
 
 ### Written Proposal
 My written proposal is where you can find the original purpose and plan for my project.
+
+### Sources
+This is where the sources can be found for the accelerometer, keypad, and EMG sensor.
