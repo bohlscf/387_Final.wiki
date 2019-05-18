@@ -4,6 +4,7 @@ Arduino Uno = $22
 Accelerometer = $6.50
 
 Keypad = $7 
+![](https://github.com/bohlscf/387_Final/blob/Pictures/Keypad%20Pic.jpg)
 
 9V battery & Connector = $2.50
 
