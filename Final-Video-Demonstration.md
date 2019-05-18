@@ -1,5 +1,5 @@
 # Final Product
-The link to my final video can be found **here**.
+The link to my final video can be found [here](https://youtu.be/Fnzfu28quIQ).
 
 The main capability of this device is to count reps during an exercise and display this number to the user. At the beginning, you are given the choice of using the device for counting reps or doing a timed exercise. In the video, I chose to count reps first, so I was then asked how many sets I would like to complete. After you type in your number, you are ready to start lifting. Every time the small breadboard is tilted forward and backwards it counts a rep. If you want to use this for bicep curls, you would place the small breadboard on your forearm and start lifting. Once you are done with the set, press the far button and your reps will be displayed. The amount of reps you complete in each set will be remembered and displayed after the conclusion of each set. In the video, only one and three sets were displayed, but two and four are also options.
 
